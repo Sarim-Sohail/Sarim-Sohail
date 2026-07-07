@@ -33,19 +33,7 @@ Currently    M.Sc Artificial Intelligence @ FAU Erlangen-Nürnberg
 | [Carzaar](https://github.com/Sarim-Sohail/Carzaar-Dealership-Management-System) | PHP · MySQL · Apache | Full-stack vehicle marketplace with SQL injection protection |
 | [Graph Visualizer](https://github.com/Sarim-Sohail/Graph-Visualizer) | C++ · SCSS | BFS · DFS · Kruskal visualized from text input |
 
----
 
-### Stats
-
-<div align="center">
-
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=Sarim-Sohail&show_icons=true&theme=transparent&hide_border=true&title_color=0BBFBF&icon_color=0BBFBF&text_color=9BA3BF&bg_color=0D0F1A)
-&nbsp;&nbsp;
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=Sarim-Sohail&layout=compact&theme=transparent&hide_border=true&title_color=0BBFBF&text_color=9BA3BF&bg_color=0D0F1A)
-
-</div>
-
----
 
 <div align="center">
 <sub>Memento Mori</sub>
