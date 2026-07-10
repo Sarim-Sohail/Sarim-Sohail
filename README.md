@@ -27,7 +27,7 @@ Currently    M.Sc Artificial Intelligence @ FAU Erlangen-Nürnberg
 
 | Project | Stack | Description |
 |---------|-------|-------------|
-| [Gleis-Reliability-Tracker](https://github.com/Sarim-Sohail/Gleis-Reliability-Tracker) | React Native (Expo) · TypeScript · SQLite | Offline Deutsche Bahn journey reliability predictor using historical delay and cancellation data |
+| [BahnCheck-DB-Connection-Checker](https://github.com/Sarim-Sohail/Gleis-Reliability-Tracker) | React Native (Expo) · TypeScript · SQLite | Offline Deutsche Bahn journey reliability predictor using historical delay and cancellation data |
 | [Alliance](https://github.com/Sarim-Sohail/Alliance-Tutoring-App-FYP) | Flutter · Firebase · Stripe | Tutor–student matching platform with video calls and payments |
 | [Spendrr](https://github.com/Sarim-Sohail/Spendrr-Financing-App) | React Native | Personal finance tracker with budget management and charts |
 | [FlavorFinder](https://github.com/Sarim-Sohail/FlavorFinder-Restaurant-Recommender) | Django · Python · ML | Cuisine prediction from ingredients — 7 classifiers benchmarked |
