@@ -5,7 +5,6 @@
 **Software Developer · AI Student · Nürnberg, Germany**
 
 [![Portfolio](https://img.shields.io/badge/sarimsohail.dev-2EC4B6?style=flat-square&logo=vercel&logoColor=black)](https://www.sarimsohail.dev)
-[BahnCheck](https://bahncheck.sarimsohail.dev/)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://linkedin.com/in/sarim-sohail-s)
 [![Email](https://img.shields.io/badge/Email-EA4335?style=flat-square&logo=gmail&logoColor=white)](mailto:sarimsohail@gmail.com)
 
