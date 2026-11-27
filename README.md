@@ -19,7 +19,7 @@ CS graduate from FAST-NUCES, currently pursuing an M.Sc in Artificial Intelligen
 ```text
 Languages    Python · TypeScript · JavaScript · C/C++ · SQL · Dart · PHP
 Frameworks   React · Next.js · React Native · Expo · FastAPI · Flask · Django · Flutter · Node.js
-Data & Tools SQLite · DuckDB · Firebase · Docker · Git
+Data & Tools SQLite · DuckDB · Firebase · Docker · Git · Figma
 Currently    M.Sc Artificial Intelligence @ FAU Erlangen-Nürnberg
 ```
 
